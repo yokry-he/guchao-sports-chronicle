@@ -1,0 +1,37 @@
+# Unity generated folders
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+
+# Unity crash and cache files
+/MemoryCaptures/
+/Recordings/
+/AssetBundles/
+/sysinfo.txt
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Visual Studio / Rider generated files
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# macOS metadata
+._*
